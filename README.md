@@ -2,9 +2,9 @@
 
 [English](#english) · [한국어](#한국어)
 
-> **If you installed 0.1.0:** AES67 does not work on mixers newly installed with 0.1.0. This is fixed in 0.1.1. Use 0.1.1 or later.
+> **If you installed 0.1.0:** AES67 does not work on mixers newly installed with 0.1.0. This is fixed in 0.1.1. Update to 0.1.1 or later.
 
-> **0.1.0 을 설치하셨다면:** 0.1.0 을 새로 설치한 믹서에서는 AES67 송수신이 되지 않습니다. 0.1.1 에서 고쳤으니 0.1.1 이나 그 뒤 버전을 쓰세요.
+> **0.1.0 을 설치하셨다면:** 0.1.0 을 새로 설치한 믹서에서는 AES67 송수신이 되지 않습니다. 0.1.1 에서 고쳤으니 0.1.1 이나 그 뒤 버전으로 업데이트하세요.
 
 ## English
 
@@ -29,10 +29,11 @@ Get the files from [**Releases**](https://github.com/jkjh8/slmix-release/release
 | File | Use it for |
 |---|---|
 | `slmix-<version>-usb.zip` | First installation: the installer image to write to a USB stick |
+| `slmix-<version>-os.slup` | Updating a mixer that already runs slmix. Settings are kept |
 | `slmix-<version>-debian-sources.tar` · `-licenses.tar.gz` | Open-source source code and license texts. Not needed to install |
 | `SHA256SUMS` | Checking your downloads |
 
-Update files (`.slup`) for mixers that are already installed will be added with later versions.
+To update, choose the `.slup` file on the web page at **SETUP → SYSTEM → UPDATE** and apply it. See [chapter 12 of the manual](manual/en/12-setup.md).
 
 ### Install
 
@@ -88,10 +89,11 @@ PC 한 대를 디지털 믹싱 콘솔로 쓰는 AoIP (AES67) 믹서입니다. �
 | 파일 | 언제 |
 |---|---|
 | `slmix-<버전>-usb.zip` | 처음 설치할 때. USB 메모리에 쓰는 설치 이미지 |
+| `slmix-<버전>-os.slup` | 이미 설치한 믹서를 새 버전으로 올릴 때. 설정은 그대로 남음 |
 | `slmix-<버전>-debian-sources.tar` · `-licenses.tar.gz` | 오픈소스 소스 코드와 라이선스 원문. 설치에는 필요 없음 |
 | `SHA256SUMS` | 받은 파일 확인용 |
 
-이미 설치한 믹서를 새 버전으로 올리는 업데이트 파일 (`.slup`) 은 다음 버전부터 함께 올립니다.
+업데이트는 웹 화면의 **SETUP → SYSTEM → UPDATE** 에서 `.slup` 파일을 골라 적용합니다. 순서는 [매뉴얼 12장](manual/ko/12-setup.md) 에 있습니다.
 
 ### 설치
 
