@@ -45,6 +45,9 @@ Two decks play background music. You can upload WAV, FLAC and MP3 files.
 3. Press ▶.
 
 - **+ NEW** creates a playlist. You choose whether it moves on to the next track.
+- Each deck has its own repeat buttons, in the PLAYBACK window and on the BGM PLAYER tab. Press a lit button again to turn it off.
+  - **LOOP 1** repeats the current track.
+  - **LOOP ALL** goes back to the first track after the last one in the playlist. It needs a playlist on the deck.
 - The decks appear as channels in the **BGM** layer, with fader, EQ and sends like any other channel. Their **MAIN** must be on to reach main.
 - **PLAYBACK** in the top bar opens a small player that stays open on every page.
 - **SPLIT** in its title bar shows BGM 1 and BGM 2 in two windows. You can move, minimize and close each one. **JOIN** puts them back in one window. This browser remembers the layout and positions.

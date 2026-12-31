@@ -2,6 +2,18 @@
 
 [← Input channels](03-channels.md) · [Contents](README.md) · [Next: Effects and plugins →](05-plugins.md)
 
+## Choosing the output port
+
+The list on the left of a bus, matrix or main window runs IN → inserts 1–8 → FADER → **OUT**. Use the **OUT** row at the bottom to choose the port this signal goes to.
+
+1. Click an empty part of the strip (**OPEN** on the main strip) to open the window.
+2. Press **OUT** below **FADER**. A stereo bus or matrix has **OUT L** and **OUT R**, and main has one row per speaker in the current format.
+3. Press a port in the list, which is grouped by device. It applies at once. Choose **— none —** to disconnect.
+
+A port that is already taken shows **in use** and the name of its source. Choosing it moves the port here. If a signal feeds several ports, the row shows **+1** and so on. To feed more than one port, add them on the **PATCH** page.
+
+> **Note** When several ports are connected, a new choice replaces only the first one, the one shown in the row. **— none —** disconnects all of them.
+
 ## Bus types
 
 Press **BUS** in the layer list to see the bus strips.
