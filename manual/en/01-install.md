@@ -81,6 +81,9 @@ Before installing, on Linux run `ethtool -T <port>`. The port can carry PTP if a
 4. Enter the number of the disk to install on.
 5. Type the disk name again to confirm. Erasing and installation start now and take a few minutes.
 6. When you see `Done. slmix is installed`, remove the USB stick and press Enter to restart.
+7. Installation is complete when the monitor shows `slmix is running.` with the addresses to open. Open one of them in a browser on another computer or tablet. While the mixer is starting, the monitor shows `slmix is starting...`.
+
+The monitor shows only this information and does not accept keyboard input. All setup and mixing is done in the browser, so you can unplug the monitor and keyboard after installation. If you see `(no network address yet)`, check the network cable and your router (DHCP).
 
 If you install with Secure Boot on, a blue enrollment screen appears once at the first start. Choose **Enroll key from disk**, select `slmix.cer`, and restart.
 
@@ -99,6 +102,7 @@ Open this address in a browser on the same network:
 
 To find the IP address:
 
+- A mixer installed from the USB stick shows its addresses on a connected monitor.
 - On a computer connected by cable, open the mixer by name and look at **WIRED PORTS** in **SETUP → NETWORK**.
 - Or look at the list of connected devices on your router's admin page.
 
