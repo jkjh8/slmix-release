@@ -76,7 +76,7 @@
 > **주의** 고른 디스크의 내용은 모두 지워진다.
 
 1. PC 의 BIOS 에서 UEFI 부팅을 켠다. Secure Boot 는 꺼 두면 가장 간단하다. TPM 은 필요 없다.
-2. [Releases](https://github.com/jkjh8/slmix-release/releases) 에서 설치 이미지 (`slmix-<버전>-usb.img.xz`) 를 받아 balenaEtcher 나 Rufus 로 USB 메모리에 쓰고, 그 USB 로 부팅한다.
+2. [Releases](https://github.com/jkjh8/slmix-release/releases) 에서 설치 이미지 (`slmix-<버전>-usb.zip`) 를 받아 압축을 풀고, 나온 `.img` 파일을 balenaEtcher 나 Rufus 로 USB 메모리에 쓴 다음, 그 USB 로 부팅한다.
 3. 사용 허가 (라이선스) 가 영어로 나온다. Enter 로 넘기며 읽고, 동의하면 `yes` 를 입력한다. `no` 를 입력하면 디스크를 건드리지 않고 멈추고, 그 밖의 값은 다시 묻는다. 한국어 원문은 설치된 장비와 공개 저장소의 LICENSE.md 에 있다.
 4. 디스크 목록에서 설치할 디스크 번호를 입력한다. 없는 번호를 넣으면 다시 묻는다.
 5. 확인을 위해 디스크 이름을 그대로 한 번 더 입력한다. 잘못 넣으면 다시 묻고, Enter 만 누르면 디스크 고르기로 돌아간다. 이름이 맞으면 디스크가 지워지고 설치가 시작된다. 몇 분 걸린다. 그만두려면 이름을 넣기 전에 USB 를 빼고 PC 를 끈다. 그때까지는 디스크에 아무것도 쓰지 않는다.

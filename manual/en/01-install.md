@@ -76,7 +76,7 @@ Before installing, on Linux run `ethtool -T <port>`. The port can carry PTP if a
 > **Caution** Everything on the disk you choose is erased.
 
 1. In the PC's BIOS, turn on UEFI boot. Turning Secure Boot off is simplest. A TPM is not needed.
-2. Download the installer image (`slmix-<version>-usb.img.xz`) from [Releases](https://github.com/jkjh8/slmix-release/releases), write it to a USB stick with balenaEtcher or Rufus, and boot from it.
+2. Download the installer image (`slmix-<version>-usb.zip`) from [Releases](https://github.com/jkjh8/slmix-release/releases), unzip it, write the `.img` file inside to a USB stick with balenaEtcher or Rufus, and boot from it.
 3. The slmix license is shown. Press Enter to page through it and type `yes` to accept. `no` stops the installer without touching any disk, and any other answer is asked again.
 4. Enter the number of the disk to install on. A number that is not in the list is asked again.
 5. Type the disk name again to confirm. A wrong name is asked again, and pressing Enter alone goes back to the disk list. Once the name matches, the disk is erased and installation starts, which takes a few minutes. To cancel, remove the USB stick and turn the PC off before you enter the name. Nothing is written to the disk until then.

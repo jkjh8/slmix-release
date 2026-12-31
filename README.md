@@ -20,7 +20,7 @@ Get the files from [**Releases**](https://github.com/jkjh8/slmix-release/release
 
 | File | Use it for |
 |---|---|
-| `slmix-<version>-usb.img.xz` | First installation: the installer image to write to a USB stick |
+| `slmix-<version>-usb.zip` | First installation: the installer image to write to a USB stick |
 | `slmix-<version>-debian-sources.tar` · `-licenses.tar.gz` | Open-source source code and license texts. Not needed to install |
 | `SHA256SUMS` | Checking your downloads |
 
@@ -30,7 +30,7 @@ Update files (`.slup`) for mixers that are already installed will be added with 
 
 > **Caution** Everything on the disk you choose is erased.
 
-1. Write `slmix-<version>-usb.img.xz` to a USB stick with [balenaEtcher](https://etcher.balena.io) or [Rufus](https://rufus.ie). You do not need to unpack it.
+1. Unzip `slmix-<version>-usb.zip` and write the `.img` file inside to a USB stick with [balenaEtcher](https://etcher.balena.io) or [Rufus](https://rufus.ie).
 2. Boot the mixer PC from that stick (UEFI), accept the license, and choose the disk as the screen tells you.
 3. When it finishes, remove the stick, restart, and open `http://mixingconsole.local/` in a browser on the same network.
 
@@ -75,7 +75,7 @@ PC 한 대를 디지털 믹싱 콘솔로 쓰는 AoIP (AES67) 믹서입니다. �
 
 | 파일 | 언제 |
 |---|---|
-| `slmix-<버전>-usb.img.xz` | 처음 설치할 때. USB 메모리에 쓰는 설치 이미지 |
+| `slmix-<버전>-usb.zip` | 처음 설치할 때. USB 메모리에 쓰는 설치 이미지 |
 | `slmix-<버전>-debian-sources.tar` · `-licenses.tar.gz` | 오픈소스 소스 코드와 라이선스 원문. 설치에는 필요 없음 |
 | `SHA256SUMS` | 받은 파일 확인용 |
 
@@ -85,7 +85,7 @@ PC 한 대를 디지털 믹싱 콘솔로 쓰는 AoIP (AES67) 믹서입니다. �
 
 > **주의** 고른 디스크의 내용은 모두 지워집니다.
 
-1. `slmix-<버전>-usb.img.xz` 를 [balenaEtcher](https://etcher.balena.io) 나 [Rufus](https://rufus.ie) 로 USB 메모리에 씁니다. 압축을 풀 필요가 없습니다.
+1. `slmix-<버전>-usb.zip` 의 압축을 풀고, 나온 `.img` 파일을 [balenaEtcher](https://etcher.balena.io) 나 [Rufus](https://rufus.ie) 로 USB 메모리에 씁니다.
 2. 믹서로 쓸 PC 를 그 USB 로 부팅하고 (UEFI), 사용 허가에 동의한 뒤 화면의 안내대로 디스크를 고릅니다.
 3. 설치가 끝나면 USB 를 빼고 다시 시작한 뒤, 같은 네트워크의 브라우저에서 `http://mixingconsole.local/` 을 엽니다.
 
