@@ -2,9 +2,9 @@
 
 [English](#english) · [한국어](#한국어)
 
-> **Known issue in 0.1.0: AES67 does not work.** On a mixer newly installed with 0.1.0, the audio engine clock does not lock to PTP, so AES67 audio is neither sent nor received. Restarting does not help. A fixed version, 0.1.1, is coming soon. If you need AES67, please wait for it.
+> **If you installed 0.1.0:** AES67 does not work on mixers newly installed with 0.1.0. This is fixed in 0.1.1. Use 0.1.1 or later.
 
-> **0.1.0 의 알려진 문제: AES67 송수신이 되지 않습니다.** 0.1.0 을 새로 설치한 믹서에서는 오디오 엔진의 시계가 PTP 에 잠기지 않아 AES67 소리를 보내지도 받지도 못합니다. 다시 시작해도 낫지 않습니다. 문제를 고친 0.1.1 을 곧 올립니다. AES67 을 쓰시려면 0.1.1 을 기다려 주세요.
+> **0.1.0 을 설치하셨다면:** 0.1.0 을 새로 설치한 믹서에서는 AES67 송수신이 되지 않습니다. 0.1.1 에서 고쳤으니 0.1.1 이나 그 뒤 버전을 쓰세요.
 
 ## English
 
