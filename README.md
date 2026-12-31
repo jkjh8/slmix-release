@@ -8,11 +8,15 @@ slmix is an AoIP (AES67) mixer that turns a single PC into a digital mixing cons
 
 ![Console screen](manual/img/console.webp)
 
-- 192 input channels, 96 mix buses, 32 matrices, 384/384 AES67 channels in and out (usable numbers depend on the PC)
+- 192 stereo input channels, 96 stereo mix buses, 32 matrices, 384/384 AES67 channels in and out (usable numbers depend on the PC)
 - 40 plugins, multitrack recording and playback, scenes and shows
 - AI assistant, and external control by Stream Deck, MIDI, OSC and TCP/IP
 
 See the **[brochure (PDF)](brochure/slmix-brochure-en.pdf)** for a tour of the screens and features.
+
+### Channel count and test PC
+
+slmix was tested on a PC with an Intel Core i5-14500 and 8 GB of RAM. The current version is set to 192 stereo inputs × 96 stereo buses so that it runs stably on that system. A faster PC can mix more channels, and a version with more channels can be provided if you need one. Ask in the [issues](https://github.com/jkjh8/slmix-release/issues).
 
 ### Download
 
@@ -63,11 +67,15 @@ PC 한 대를 디지털 믹싱 콘솔로 쓰는 AoIP (AES67) 믹서입니다. �
 
 ![콘솔 화면](manual/img/console.webp)
 
-- 입력 192 채널, 믹스 버스 96, 매트릭스 32, AES67 송수신 384/384 (실제 수는 PC 성능에 따라 다름)
+- 스테레오 입력 192 채널, 스테레오 믹스 버스 96, 매트릭스 32, AES67 송수신 384/384 (실제 수는 PC 성능에 따라 다름)
 - 플러그인 40종, 멀티트랙 녹음과 재생, 장면과 쇼
 - AI 도우미, Stream Deck · MIDI · OSC · TCP/IP 외부 제어
 
 화면과 기능은 **[소개 자료 (PDF)](brochure/slmix-brochure-ko.pdf)** 에서 한눈에 볼 수 있습니다.
+
+### 채널 수와 시험 PC
+
+시험은 Intel Core i5-14500, 램 8 GB PC 에서 했습니다. 지금 버전은 이 시스템에서 안정적으로 돌도록 스테레오 입력 192 × 스테레오 버스 96 으로 정했습니다. PC 성능이 올라가면 더 많은 채널을 믹스할 수 있고, 필요하면 채널 수를 늘린 버전을 제공할 수 있습니다. [Issues](https://github.com/jkjh8/slmix-release/issues) 에 남겨 주세요.
 
 ### 내려받기
 
