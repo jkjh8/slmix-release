@@ -65,6 +65,7 @@ Get the files from [**Releases**](https://github.com/jkjh8/slmix-release/release
 |---|---|
 | `slmix-<version>-usb.zip` | First installation: the installer image to write to a USB stick |
 | `slmix-<version>-os.slup` | Updating a mixer that already runs slmix. Settings are kept |
+| `slmix-plugin-studio-<version>-setup.exe` | Plugin Studio, the Windows program for making your own plugins. Optional. See [chapter 15](manual/en/15-plugin-studio.md) |
 | `slmix-<version>-debian-sources.tar` · `-licenses.tar.gz` | Open-source source code and license texts. Not needed to install |
 | `SHA256SUMS` | Checking your downloads |
 
@@ -160,6 +161,7 @@ PC 한 대를 디지털 믹싱 콘솔로 쓰는 AoIP (AES67) 믹서입니다. �
 |---|---|
 | `slmix-<버전>-usb.zip` | 처음 설치할 때. USB 메모리에 쓰는 설치 이미지 |
 | `slmix-<버전>-os.slup` | 이미 설치한 믹서를 새 버전으로 올릴 때. 설정은 그대로 남음 |
+| `slmix-plugin-studio-<버전>-setup.exe` | 내 플러그인을 만드는 윈도 프로그램 Plugin Studio. 필요할 때만. [매뉴얼 15장](manual/ko/15-plugin-studio.md) |
 | `slmix-<버전>-debian-sources.tar` · `-licenses.tar.gz` | 오픈소스 소스 코드와 라이선스 원문. 설치에는 필요 없음 |
 | `SHA256SUMS` | 받은 파일 확인용 |
 

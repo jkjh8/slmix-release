@@ -263,6 +263,27 @@ Over Wi-Fi this name may not open because the router does not pass mDNS on. Use 
 
 ## Audio devices
 
-**AUDIO DEVICES** shows the state of USB and PCIe audio interfaces. An interface that is set up on the mixer reconnects by itself after you unplug it and plug it back in. While it is missing, its inputs are silent. An interface that does not support the mixer's sample rate stays silent.
+Add and remove USB audio interfaces under **AUDIO DEVICES**, at the bottom of **SETUP → AUDIO I/O**.
+
+1. Plug the interface into the mixer PC. Within a few seconds it is listed as **connected — not added yet**.
+2. Press **ADD** and confirm. All inputs and outputs of the interface become ports.
+3. Choose an input of the interface as a channel **SOURCE**, and an output of the interface as the **OUTPUT** of the main or a bus.
+
+> **Caution** ADD and REMOVE restart the engine. There is no sound on any output for a few seconds. They are not available while recording.
+
+An added interface reconnects by itself after you unplug it and plug it back in, or after a power cycle. While it is missing, its inputs are silent. An interface that does not support the mixer's sample rate stays silent. Two interfaces of the same model can swap places depending on the order they are plugged in.
+
+### Buffer and latency
+
+A USB interface runs on its own clock, so the mixer keeps converting the sample rate (SRC) and holds a buffer in between. Set the amount for each interface.
+
+| Item | Meaning | Default |
+|---|---|---|
+| **BUFFER** | The amount exchanged with the interface at a time | 96 samples (2 ms at 48 kHz) |
+| **MARGIN** | Spare time for data that arrives late. AUTO = twice the BUFFER + 64 samples | AUTO |
+| **LATENCY** | The current input and output latency (estimate), with the number of dropouts below it | |
+
+- To lower the latency, reduce BUFFER one step at a time. If you hear clicks or **dropouts** goes up, go back up one step.
+- A change interrupts only that interface for a moment. Other inputs and outputs keep running.
 
 [← Recording and playback](08-recording.md) · [Contents](README.md) · [Next: External control →](10-control.md)

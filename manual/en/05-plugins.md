@@ -15,6 +15,18 @@ Every input, bus, matrix and main has eight insert slots. The signal passes thro
 
 When a plugin adds latency, slmix delays the other channels to match, which raises the overall latency. Avoid high-latency plugins on channels that feed monitor mixes. The delay of PITCH SHIFTER is not matched this way.
 
+## Plugins that follow the tempo
+
+A plugin that uses the tempo has a **TEMPO** row at the top of its window. The mixer has one tempo, so a change here reaches every plugin that uses it.
+
+- Type a number, or press **TAP** in time.
+- Pressing **SYNC** makes that moment the first beat.
+- Choose the number of beats in a bar on the right.
+
+While the multitrack player runs, the beat follows the playback position. Loading a scene does not change the tempo.
+
+Some plugins also have a note box. The text is saved with the channel and in scenes.
+
 ## Plugin list
 
 Controls, ranges and tips for each plugin are in [chapter 14, Plugin reference](14-plugin-reference.md).
