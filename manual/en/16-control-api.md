@@ -1,6 +1,6 @@
 # 16. External control API
 
-[← Plugin Studio](15-plugin-studio.md) · [Contents](README.md)
+[← Plugin Studio](15-plugin-studio.md) · [Contents](README.md) · [Next: Mixing without any equipment →](17-virtual-rehearsal.md)
 
 This is the full reference for controlling the mixer from Crestron, AMX, Q-SYS, Companion or your own software. [Chapter 10](10-control.md) covers setup and simple examples. A Stream Deck uses the plugin in [chapter 10](10-control.md#stream-deck), and its **Custom Control** action takes the target names below. MCP, for connecting AI apps, is in [chapter 11](11-ai.md).
 
@@ -879,4 +879,4 @@ No parameters.
 - **Names with spaces fail**: use double quotes in TCP text.
 - **The name address does not connect**: enter the IP address in the controller instead of `.local`.
 
-[← Plugin Studio](15-plugin-studio.md) · [Contents](README.md)
+[← Plugin Studio](15-plugin-studio.md) · [Contents](README.md) · [Next: Mixing without any equipment →](17-virtual-rehearsal.md)

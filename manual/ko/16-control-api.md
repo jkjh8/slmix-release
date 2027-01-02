@@ -1,6 +1,6 @@
 # 16. 외부 제어 API
 
-[← Plugin Studio](15-plugin-studio.md) · [차례](README.md)
+[← Plugin Studio](15-plugin-studio.md) · [차례](README.md) · [다음: 장비 없이 믹싱해 보기 →](17-virtual-rehearsal.md)
 
 Crestron · AMX · Q-SYS · Companion 같은 제어기나 직접 만든 프로그램에서 믹서를 다룰 때 보는 상세 목록이다. 켜는 법과 간단한 예는 [10장](10-control.md) 에 있다. Stream Deck 은 [10장](10-control.md#stream-deck) 의 플러그인을 쓰고, **Custom Control** 에 아래 대상 이름을 넣을 수 있다. AI 앱을 붙이는 MCP 는 [11장](11-ai.md) 에 있다.
 
@@ -879,4 +879,4 @@ meter in/1 -27.6 in/2 -19.4 in/3 -inf main/L -19.7 main/R -20.5
 - **이름에 공백이 있으면 안 된다**: TCP 텍스트에서는 큰따옴표로 묶는다.
 - **이름 주소로 안 붙는다**: 제어기에는 `.local` 대신 IP 주소를 넣는다.
 
-[← Plugin Studio](15-plugin-studio.md) · [차례](README.md)
+[← Plugin Studio](15-plugin-studio.md) · [차례](README.md) · [다음: 장비 없이 믹싱해 보기 →](17-virtual-rehearsal.md)

@@ -13,7 +13,7 @@ slmix 는 PC 한 대를 디지털 믹싱 콘솔로 쓰는 AoIP (Audio over IP) �
 - **Plugin Studio** : 윈도에서 내 플러그인을 만들어 믹서로 보낸다 ([15장](15-plugin-studio.md)).
 - **서라운드와 오토믹서** : 메인을 7.1 까지 쓰고, 회의 마이크를 자동으로 섞는다 ([4장](04-buses-main.md)).
 - **외부 제어** : 페이더 서피스 · MIDI · Stream Deck · OSC · TCP/IP 로 다룬다. 모든 명령의 목록이 있다 ([10장](10-control.md), [16장](16-control-api.md)).
-- **녹음과 버추얼 리허설** : 멀티트랙으로 녹음하고, 그 녹음을 채널로 되돌려 믹스를 다듬는다 ([8장](08-recording.md)).
+- **녹음과 버추얼 리허설** : 멀티트랙으로 녹음하고, 그 녹음을 채널로 되돌려 믹스를 다듬는다 ([8장](08-recording.md)). 장비 없이 파일만으로도 믹싱해 볼 수 있다 ([17장](17-virtual-rehearsal.md)).
 
 ![AI 도우미](../img/assist-ko.webp)
 
@@ -53,8 +53,11 @@ slmix 는 PC 한 대를 디지털 믹싱 콘솔로 쓰는 AoIP (Audio over IP) �
 14. [플러그인 상세](14-plugin-reference.md)
 15. [Plugin Studio](15-plugin-studio.md)
 16. [외부 제어 API](16-control-api.md)
+17. [장비 없이 믹싱해 보기 (버추얼 리허설)](17-virtual-rehearsal.md)
 
 ## 처음 소리 내기
+
+마이크나 AES67 장비가 아직 없다면 [17장](17-virtual-rehearsal.md) 을 따라 파일로 먼저 해 본다.
 
 1. 브라우저에서 믹서를 연다 ([1장](01-install.md)).
 2. **SETUP → AUDIO I/O** 에서 네트워크 스트림을 받는다 ([9장](09-network.md)).

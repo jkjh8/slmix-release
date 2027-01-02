@@ -13,7 +13,7 @@ slmix turns a PC into a digital mixing console for AoIP (Audio over IP). Audio e
 - **Plugin Studio**: make your own plugins on Windows and send them to the mixer ([chapter 15](15-plugin-studio.md)).
 - **Surround and automixer**: use main up to 7.1 and mix conference microphones automatically ([chapter 4](04-buses-main.md)).
 - **External control**: use fader surfaces, MIDI, Stream Deck, OSC and TCP/IP, with a full command reference ([chapter 10](10-control.md), [chapter 16](16-control-api.md)).
-- **Recording and virtual rehearsal**: record multitrack, then play it back through the channels to refine the mix ([chapter 8](08-recording.md)).
+- **Recording and virtual rehearsal**: record multitrack, then play it back through the channels to refine the mix ([chapter 8](08-recording.md)). You can also mix from files alone, with no equipment ([chapter 17](17-virtual-rehearsal.md)).
 
 ![AI assistant](../img/assist-en.webp)
 
@@ -53,8 +53,11 @@ How many channels and plugins you can actually run depends on the PC. Watch **EN
 14. [Plugin reference](14-plugin-reference.md)
 15. [Plugin Studio](15-plugin-studio.md)
 16. [External control API](16-control-api.md)
+17. [Mixing without any equipment (virtual rehearsal)](17-virtual-rehearsal.md)
 
 ## Getting your first sound
+
+No microphones or AES67 devices yet? Start with files instead, as described in [chapter 17](17-virtual-rehearsal.md).
 
 1. Open the mixer in a browser ([chapter 1](01-install.md)).
 2. In **SETUP → AUDIO I/O**, receive a network stream ([chapter 9](09-network.md)).

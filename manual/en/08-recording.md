@@ -21,7 +21,7 @@ Free disk space is shown at the upper right. One track at 48 kHz takes about 0.7
 
 ![SESSIONS tab](../img/rec-sess.webp)
 
-Play a recorded session in place of the channel inputs and set up a mix without the performers.
+Play a recorded session in place of the channel inputs and set up a mix without the performers. For a full walkthrough, from preparing files to listening, see [chapter 17](17-virtual-rehearsal.md).
 
 1. Open a session in the **SESSIONS** list.
 2. Choose a channel for each lane. **AUTO** assigns them in order.
