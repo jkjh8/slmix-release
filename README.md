@@ -16,7 +16,42 @@ slmix is an AoIP (AES67) mixer that turns a single PC into a digital mixing cons
 - 40 plugins, multitrack recording and playback, scenes and shows
 - AI assistant, and external control by Stream Deck, MIDI, OSC and TCP/IP
 
-See the **[brochure (PDF)](brochure/slmix-brochure-en.pdf)** for a tour of the screens and features.
+### Brochure
+
+Click a page to enlarge it, or open the **[PDF](brochure/slmix-brochure-en.pdf)**.
+
+<p><a href="brochure/pages/en-01.jpg"><img src="brochure/pages/en-01.jpg" width="32%" alt="Brochure page 1"></a>
+<a href="brochure/pages/en-02.jpg"><img src="brochure/pages/en-02.jpg" width="32%" alt="Brochure page 2"></a>
+<a href="brochure/pages/en-03.jpg"><img src="brochure/pages/en-03.jpg" width="32%" alt="Brochure page 3"></a></p>
+
+<details>
+<summary><b>Show all 25 pages</b></summary>
+<p><a href="brochure/pages/en-01.jpg"><img src="brochure/pages/en-01.jpg" width="49%" alt="Brochure page 1"></a>
+<a href="brochure/pages/en-02.jpg"><img src="brochure/pages/en-02.jpg" width="49%" alt="Brochure page 2"></a>
+<a href="brochure/pages/en-03.jpg"><img src="brochure/pages/en-03.jpg" width="49%" alt="Brochure page 3"></a>
+<a href="brochure/pages/en-04.jpg"><img src="brochure/pages/en-04.jpg" width="49%" alt="Brochure page 4"></a>
+<a href="brochure/pages/en-05.jpg"><img src="brochure/pages/en-05.jpg" width="49%" alt="Brochure page 5"></a>
+<a href="brochure/pages/en-06.jpg"><img src="brochure/pages/en-06.jpg" width="49%" alt="Brochure page 6"></a>
+<a href="brochure/pages/en-07.jpg"><img src="brochure/pages/en-07.jpg" width="49%" alt="Brochure page 7"></a>
+<a href="brochure/pages/en-08.jpg"><img src="brochure/pages/en-08.jpg" width="49%" alt="Brochure page 8"></a>
+<a href="brochure/pages/en-09.jpg"><img src="brochure/pages/en-09.jpg" width="49%" alt="Brochure page 9"></a>
+<a href="brochure/pages/en-10.jpg"><img src="brochure/pages/en-10.jpg" width="49%" alt="Brochure page 10"></a>
+<a href="brochure/pages/en-11.jpg"><img src="brochure/pages/en-11.jpg" width="49%" alt="Brochure page 11"></a>
+<a href="brochure/pages/en-12.jpg"><img src="brochure/pages/en-12.jpg" width="49%" alt="Brochure page 12"></a>
+<a href="brochure/pages/en-13.jpg"><img src="brochure/pages/en-13.jpg" width="49%" alt="Brochure page 13"></a>
+<a href="brochure/pages/en-14.jpg"><img src="brochure/pages/en-14.jpg" width="49%" alt="Brochure page 14"></a>
+<a href="brochure/pages/en-15.jpg"><img src="brochure/pages/en-15.jpg" width="49%" alt="Brochure page 15"></a>
+<a href="brochure/pages/en-16.jpg"><img src="brochure/pages/en-16.jpg" width="49%" alt="Brochure page 16"></a>
+<a href="brochure/pages/en-17.jpg"><img src="brochure/pages/en-17.jpg" width="49%" alt="Brochure page 17"></a>
+<a href="brochure/pages/en-18.jpg"><img src="brochure/pages/en-18.jpg" width="49%" alt="Brochure page 18"></a>
+<a href="brochure/pages/en-19.jpg"><img src="brochure/pages/en-19.jpg" width="49%" alt="Brochure page 19"></a>
+<a href="brochure/pages/en-20.jpg"><img src="brochure/pages/en-20.jpg" width="49%" alt="Brochure page 20"></a>
+<a href="brochure/pages/en-21.jpg"><img src="brochure/pages/en-21.jpg" width="49%" alt="Brochure page 21"></a>
+<a href="brochure/pages/en-22.jpg"><img src="brochure/pages/en-22.jpg" width="49%" alt="Brochure page 22"></a>
+<a href="brochure/pages/en-23.jpg"><img src="brochure/pages/en-23.jpg" width="49%" alt="Brochure page 23"></a>
+<a href="brochure/pages/en-24.jpg"><img src="brochure/pages/en-24.jpg" width="49%" alt="Brochure page 24"></a>
+<a href="brochure/pages/en-25.jpg"><img src="brochure/pages/en-25.jpg" width="49%" alt="Brochure page 25"></a></p>
+</details>
 
 ### Channel count and test PC
 
@@ -76,7 +111,42 @@ PC 한 대를 디지털 믹싱 콘솔로 쓰는 AoIP (AES67) 믹서입니다. �
 - 플러그인 40종, 멀티트랙 녹음과 재생, 장면과 쇼
 - AI 도우미, Stream Deck · MIDI · OSC · TCP/IP 외부 제어
 
-화면과 기능은 **[소개 자료 (PDF)](brochure/slmix-brochure-ko.pdf)** 에서 한눈에 볼 수 있습니다.
+### 소개 자료
+
+쪽을 누르면 크게 보입니다. **[PDF 로 보기](brochure/slmix-brochure-ko.pdf)**
+
+<p><a href="brochure/pages/ko-01.jpg"><img src="brochure/pages/ko-01.jpg" width="32%" alt="소개 자료 1 쪽"></a>
+<a href="brochure/pages/ko-02.jpg"><img src="brochure/pages/ko-02.jpg" width="32%" alt="소개 자료 2 쪽"></a>
+<a href="brochure/pages/ko-03.jpg"><img src="brochure/pages/ko-03.jpg" width="32%" alt="소개 자료 3 쪽"></a></p>
+
+<details>
+<summary><b>전체 25 쪽 펼쳐 보기</b></summary>
+<p><a href="brochure/pages/ko-01.jpg"><img src="brochure/pages/ko-01.jpg" width="49%" alt="소개 자료 1 쪽"></a>
+<a href="brochure/pages/ko-02.jpg"><img src="brochure/pages/ko-02.jpg" width="49%" alt="소개 자료 2 쪽"></a>
+<a href="brochure/pages/ko-03.jpg"><img src="brochure/pages/ko-03.jpg" width="49%" alt="소개 자료 3 쪽"></a>
+<a href="brochure/pages/ko-04.jpg"><img src="brochure/pages/ko-04.jpg" width="49%" alt="소개 자료 4 쪽"></a>
+<a href="brochure/pages/ko-05.jpg"><img src="brochure/pages/ko-05.jpg" width="49%" alt="소개 자료 5 쪽"></a>
+<a href="brochure/pages/ko-06.jpg"><img src="brochure/pages/ko-06.jpg" width="49%" alt="소개 자료 6 쪽"></a>
+<a href="brochure/pages/ko-07.jpg"><img src="brochure/pages/ko-07.jpg" width="49%" alt="소개 자료 7 쪽"></a>
+<a href="brochure/pages/ko-08.jpg"><img src="brochure/pages/ko-08.jpg" width="49%" alt="소개 자료 8 쪽"></a>
+<a href="brochure/pages/ko-09.jpg"><img src="brochure/pages/ko-09.jpg" width="49%" alt="소개 자료 9 쪽"></a>
+<a href="brochure/pages/ko-10.jpg"><img src="brochure/pages/ko-10.jpg" width="49%" alt="소개 자료 10 쪽"></a>
+<a href="brochure/pages/ko-11.jpg"><img src="brochure/pages/ko-11.jpg" width="49%" alt="소개 자료 11 쪽"></a>
+<a href="brochure/pages/ko-12.jpg"><img src="brochure/pages/ko-12.jpg" width="49%" alt="소개 자료 12 쪽"></a>
+<a href="brochure/pages/ko-13.jpg"><img src="brochure/pages/ko-13.jpg" width="49%" alt="소개 자료 13 쪽"></a>
+<a href="brochure/pages/ko-14.jpg"><img src="brochure/pages/ko-14.jpg" width="49%" alt="소개 자료 14 쪽"></a>
+<a href="brochure/pages/ko-15.jpg"><img src="brochure/pages/ko-15.jpg" width="49%" alt="소개 자료 15 쪽"></a>
+<a href="brochure/pages/ko-16.jpg"><img src="brochure/pages/ko-16.jpg" width="49%" alt="소개 자료 16 쪽"></a>
+<a href="brochure/pages/ko-17.jpg"><img src="brochure/pages/ko-17.jpg" width="49%" alt="소개 자료 17 쪽"></a>
+<a href="brochure/pages/ko-18.jpg"><img src="brochure/pages/ko-18.jpg" width="49%" alt="소개 자료 18 쪽"></a>
+<a href="brochure/pages/ko-19.jpg"><img src="brochure/pages/ko-19.jpg" width="49%" alt="소개 자료 19 쪽"></a>
+<a href="brochure/pages/ko-20.jpg"><img src="brochure/pages/ko-20.jpg" width="49%" alt="소개 자료 20 쪽"></a>
+<a href="brochure/pages/ko-21.jpg"><img src="brochure/pages/ko-21.jpg" width="49%" alt="소개 자료 21 쪽"></a>
+<a href="brochure/pages/ko-22.jpg"><img src="brochure/pages/ko-22.jpg" width="49%" alt="소개 자료 22 쪽"></a>
+<a href="brochure/pages/ko-23.jpg"><img src="brochure/pages/ko-23.jpg" width="49%" alt="소개 자료 23 쪽"></a>
+<a href="brochure/pages/ko-24.jpg"><img src="brochure/pages/ko-24.jpg" width="49%" alt="소개 자료 24 쪽"></a>
+<a href="brochure/pages/ko-25.jpg"><img src="brochure/pages/ko-25.jpg" width="49%" alt="소개 자료 25 쪽"></a></p>
+</details>
 
 ### 채널 수와 시험 PC
 
